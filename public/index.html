@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>astrine — free, open source projects for the community</title>
+<meta name="description" content="astrine makes projects that are free, open source, and benefit the community. Home of dynamo and abhi.">
+<link rel="canonical" href="https://astrine.works/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astrine.works/">
+<meta property="og:title" content="astrine">
+<meta property="og:description" content="Free, open source projects that benefit the community.">
+<meta property="og:image" content="https://astrine.works/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfbf9">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#16181b">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script>
+	// before first paint, so a saved theme never flashes
+	try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+</script>
+<script type="module" src="/main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+	<symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M13.5 2L4 14h7l-1 8 10-12h-7z"/></symbol>
+	<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M4 12.500l5 5L20 6.500"/></symbol>
+	<symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 3v6c0 4.500-3.200 7.800-8 9-4.800-1.200-8-4.500-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></symbol>
+	<symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.640-.89-3.640-3.95 0-.87.31-1.590.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.320-.27 2-.27s1.360.09 2 .27c1.530-1.040 2.2-.82 2.2-.82.44 1.1.16 1.920.08 2.12.51.56.82 1.27.82 2.15 0 3.070-1.870 3.750-3.650 3.950.29.25.54.73.54 1.48 0 1.070-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+	<symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 14.500A8.500 8.500 0 019.500 4a8.500 8.500 0 1010.500 10.500z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap">
+	<a class="brand" href="/">
+		<img src="/assets/astrine-mark.png" alt="" width="40" height="40">
+		<span>astrine</span>
+	</a>
+	<nav aria-label="Main">
+		<a href="#projects">Projects</a>
+		<a href="#people">People</a>
+		<a href="#contribute">Contribute</a>
+		<button class="icon-btn" id="theme" type="button" aria-label="Toggle dark mode"><svg><use href="#i-moon"/></svg></button>
+		<a class="icon-btn" href="https://github.com/astrine-works" aria-label="astrine on GitHub"><svg><use href="#i-github"/></svg></a>
+	</nav>
+</header>
+
+<main id="main" class="wrap">
+	<section class="intro">
+		<h1>Free, open source projects for everyone.</h1>
+		<p>astrine is an organization dedicated to making software that costs nothing, hides nothing, and gives something back to the community.</p>
+		<p class="links">
+			<a href="#projects">See the projects</a>
+			<a href="https://github.com/astrine-works"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+		</p>
+	</section>
+
+	<section class="values" aria-label="What we stand for">
+		<article>
+			<h2>Free</h2>
+			<p>No price tag and no sign-up. Install it, run it on your own machine, and keep it.</p>
+		</article>
+		<article>
+			<h2>Open source</h2>
+			<p>Every line is public and MIT licensed. Read it, fork it, change it, ship it.</p>
+		</article>
+		<article>
+			<h2>For the community</h2>
+			<p>Built to be useful to other people, with docs to get you going and benchmarks you can rerun.</p>
+		</article>
+	</section>
+
+	<section id="projects" >
+		<h2 class="title">Our projects</h2>
+		<p class="subtitle">Both demos below run the real project code, right here in your browser.</p>
+
+		<article class="project" id="dynamo">
+			<div class="project-info">
+				<h3><svg aria-hidden="true"><use href="#i-bolt"/></svg>dynamo <span class="badge">alpha</span></h3>
+				<p class="tagline">A small, fast service-worker web proxy engine that stays faithful to the web platform.</p>
+				<dl class="stats">
+					<div><dt>fidelity checks</dt><dd>169/169</dd></div>
+					<div><dt>escape vectors leaked</dt><dd>0/80</dd></div>
+					<div><dt>shipped, brotli</dt><dd>~63 KB</dd></div>
+					<div><dt>JS rewriting</dt><dd>~350 MB/s</dd></div>
+				</dl>
+				<p class="fine">Measured with <a href="https://github.com/Fracital/powerMouse/tree/master/bench">powerMouse's harness</a>. <a href="https://github.com/astrine-works/dynamo#benchmarks">Full table and method</a>.</p>
+				<div class="install">
+					<code>npm install dynamo-proxy</code>
+					<button type="button" class="copy">Copy</button>
+				</div>
+				<p class="links">
+					<a href="https://github.com/astrine-works/dynamo">GitHub</a>
+					<a href="https://github.com/astrine-works/dynamo/blob/HEAD/docs/getting-started.md">Getting started</a>
+					<a href="https://www.npmjs.com/package/dynamo-proxy">npm</a>
+				</p>
+			</div>
+
+			<div class="demo" id="rewriter">
+				<div class="demo-head">
+					<h4>Try the rewriter</h4>
+					<div class="chips" role="group" aria-label="Examples">
+						<button type="button" data-sample="location">location</button>
+						<button type="button" data-sample="messages">postMessage</button>
+						<button type="button" data-sample="minified">minified</button>
+						<button type="button" data-sample="untouched">untouched</button>
+					</div>
+				</div>
+				<label for="js-in">Your JavaScript</label>
+				<textarea id="js-in" spellcheck="false" autocapitalize="off" autocomplete="off" rows="6"></textarea>
+				<label for="js-out">What the proxied page runs</label>
+				<pre id="js-out" tabindex="0"><code></code></pre>
+				<p class="readout" id="js-stats" role="status">Loading the rewriter…</p>
+			</div>
+		</article>
+
+		<article class="project" id="abhi">
+			<div class="project-info">
+				<h3><svg aria-hidden="true"><use href="#i-shield"/></svg>abhi</h3>
+				<p class="tagline">Memory-hard proof-of-work bot protection: an invisible checking screen and a form captcha that stop crawlers, web filters, headless browsers and scrapers.</p>
+				<dl class="stats">
+					<div><dt>wait for real visitors</dt><dd>~0.5 s</dd></div>
+					<div><dt>native solver speed edge</dt><dd>~1.0×</dd></div>
+					<div><dt>layers of checks</dt><dd>7</dd></div>
+					<div><dt>dependencies</dt><dd>0</dd></div>
+				</dl>
+				<p class="fine">Works with Node, Express, Fastify, Hono, Bun, Deno and Cloudflare Workers. <a href="https://github.com/astrine-works/abhi#limits">Read what it can't do</a>.</p>
+				<div class="install">
+					<code>npm install @astrine-works/abhi</code>
+					<button type="button" class="copy">Copy</button>
+				</div>
+				<p class="links">
+					<a href="https://github.com/astrine-works/abhi">GitHub</a>
+					<a href="https://github.com/astrine-works/abhi/blob/HEAD/docs/guide.md">Guide</a>
+					<a href="https://www.npmjs.com/package/@astrine-works/abhi">npm</a>
+				</p>
+			</div>
+
+			<div class="demo" id="pow">
+				<div class="demo-head">
+					<h4>Solve a puzzle</h4>
+					<fieldset class="chips">
+						<legend class="sr">Difficulty</legend>
+						<label><input type="radio" name="bits" value="8" checked><span>easy</span></label>
+						<label><input type="radio" name="bits" value="10"><span>medium</span></label>
+						<label><input type="radio" name="bits" value="11"><span>hard</span></label>
+					</fieldset>
+				</div>
+				<div class="check">
+					<div class="ring">
+						<svg viewBox="0 0 120 120" aria-hidden="true"><g id="pow-segments"></g></svg>
+						<svg class="ring-mark" aria-hidden="true"><use href="#i-shield"/></svg>
+					</div>
+					<p class="check-status"><span id="pow-status" role="status">ready when you are</span><svg aria-hidden="true"><use href="#i-check"/></svg></p>
+					<button type="button" class="button" id="pow-run">Check my browser</button>
+				</div>
+				<dl class="meter">
+					<div><dt>hashes</dt><dd id="pow-hashes">0</dd></div>
+					<div><dt>time</dt><dd id="pow-time">0 ms</dd></div>
+					<div><dt>workers</dt><dd id="pow-workers">–</dd></div>
+				</dl>
+				<p class="readout">abhi gives riskier-looking visitors a harder puzzle. All three pass here; harder ones just take longer. This is only the proof-of-work layer (16 scrypt sub-puzzles, 128 KB of memory per attempt), and nothing leaves your device.</p>
+			</div>
+		</article>
+	</section>
+
+	<section id="people" >
+		<h2 class="title">People</h2>
+		<p class="subtitle">The folks behind the commits.</p>
+		<ul class="people">
+			<li><a href="https://github.com/x8rr"><img src="/assets/avatars/x8rr.webp" alt="" width="48" height="48"><span><strong>x8rr</strong>dynamo, abhi</span></a></li>
+			<li><a href="https://github.com/aerialascent"><img src="/assets/avatars/aerialascent.webp" alt="" width="48" height="48"><span><strong>aerialascent</strong>dynamo</span></a></li>
+		</ul>
+	</section>
+
+	<section id="contribute">
+		<h2 class="title">Pitch in</h2>
+		<p>Found a bug? Fixed one? Have an idea? Issues and pull requests are how these projects get better, and yours are welcome.</p>
+		<p class="links">
+			<a href="https://github.com/astrine-works/dynamo/issues">dynamo issues</a>
+			<a href="https://github.com/astrine-works/abhi/issues">abhi issues</a>
+		</p>
+	</section>
+</main>
+
+<footer class="wrap">
+	<p>Free and open source, for the community.</p>
+	<nav aria-label="Footer">
+		<a href="https://github.com/astrine-works">GitHub</a>
+		<a href="https://github.com/astrine-works/dynamo">dynamo</a>
+		<a href="https://github.com/astrine-works/abhi">abhi</a>
+	</nav>
+</footer>
+</body>
+</html>
