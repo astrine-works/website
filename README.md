@@ -10,6 +10,6 @@ scripts/vendor.sh                       # refresh demo code from ../dynamo and .
 node scripts/people.mjs                 # refresh the People section from GitHub
 ```
 
-The People section is generated: a [daily workflow](.github/workflows/people.yml) lists everyone who has committed to a project repository, copies their avatars into `public/assets/avatars/`, and commits any changes. Edits between the `people` markers in `index.html` are overwritten.
+The People section is generated: an [hourly workflow](.github/workflows/people.yml) lists everyone who has committed to a project repository, copies their avatars into `public/assets/avatars/`, and commits any changes. Edits between the `people` markers in `index.html` are overwritten.
 
 The live demos run the projects' own code, copied into `public/vendor/`. The stats on the page come from each project's README, so update them together.
