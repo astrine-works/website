@@ -134,7 +134,7 @@ textarea { min-height: 9rem; resize: vertical; }
 .meter dt { font-size: .75rem; color: var(--muted); }
 
 /* ---------- people, footer, 404 ---------- */
-.people { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+.people { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
 .people a { display: flex; align-items: center; gap: .75rem; color: var(--muted); font-size: .85rem; text-decoration: none; }
 .people img { width: 48px; height: 48px; border-radius: 50%; }
 .people strong { display: block; font-size: .95rem; color: var(--ink); }
