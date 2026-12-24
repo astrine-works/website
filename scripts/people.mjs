@@ -49,8 +49,8 @@ const files = await Promise.all(sorted.map(async ({ login, avatar_url }) => {
 }));
 
 const items = sorted.map(({ login, repos }, i) => {
-	const names = repos.sort((a, b) => b.contributions - a.contributions).map((r) => r.name).join(', ');
-	return `\t\t\t<li><a href="https://github.com/${login}"><img src="/assets/avatars/${files[i].name}" alt="" width="48" height="48"><span><strong>${login}</strong>${names}</span></a></li>\n`;
+	const tags = repos.sort((a, b) => b.contributions - a.contributions).map((r) => `<span>${r.name}</span>`).join('');
+	return `\t\t\t<li><a href="https://github.com/${login}"><img src="/assets/avatars/${files[i].name}" alt="" width="48" height="48"><span><strong>${login}</strong><span class="tags">${tags}</span></span></a></li>\n`;
 }).join('');
 
 const html = await readFile(page, 'utf8');
