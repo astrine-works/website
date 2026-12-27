@@ -12,4 +12,4 @@ node scripts/people.mjs                 # refresh the People section from GitHub
 
 The People section is generated: an [hourly workflow](.github/workflows/people.yml) lists everyone who has committed to a project repository, copies their avatars into `public/assets/avatars/`, and commits any changes. Edits between the `people` markers in `index.html` are overwritten.
 
-The live demos run the projects' own code, copied into `public/vendor/`. The stats on the page come from each project's README, so update them together.
+The live demos run the projects' own code, copied into `public/vendor/`. The Wyvern picture is `docs/images/fleet.png` from its repository, made by its `scripts/screenshot.ts`. The stats for dynamo and abhi come from their READMEs, and Wyvern's from its README, `package.json`, `scripts/fixtures.ts` and the size of its npm tarball, so update them together.

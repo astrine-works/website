@@ -86,6 +86,10 @@ section[id] { scroll-margin-top: 1rem; }
 .button:hover, .copy:hover, .chips button:hover, .chips span:hover { border-color: var(--muted); }
 .button:disabled { cursor: progress; opacity: .6; }
 
+.shot { margin: 1.5rem 0 0; }
+.shot img { height: auto; border: 1px solid var(--line); border-radius: 4px; }
+.shot figcaption { margin-top: .5rem; font-size: .8rem; color: var(--muted); }
+
 /* ---------- demos ---------- */
 .demo { display: flex; flex-direction: column; gap: .6rem; margin-top: 1.5rem; padding: 1.1rem; }
 .demo-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem; }
